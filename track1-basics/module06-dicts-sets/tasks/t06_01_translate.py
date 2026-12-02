@@ -20,4 +20,16 @@ DICTIONARY = {
 }
 
 # TODO: прочитайте слово и найдите перевод
+DICTIONARY = {
+    "cat": "кот",
+    "dog": "собака",
+    "house": "дом",
+    "sun": "солнце",
+}
 
+word = input().strip().lower()
+
+if word in DICTIONARY:
+    print(DICTIONARY[word])
+else:
+    print("нет в словаре")

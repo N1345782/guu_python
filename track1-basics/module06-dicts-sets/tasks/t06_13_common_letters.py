@@ -15,4 +15,13 @@
 """
 
 # TODO: множества букв двух строк, пересечение, сортировка
+s1 = input().lower()
+s2 = input().lower()
 
+letters1 = {ch for ch in s1 if ch.isalpha()}
+letters2 = {ch for ch in s2 if ch.isalpha()}
+
+common = sorted(letters1 & letters2)
+
+if common:
+    print(" ".join(common))

@@ -16,3 +16,11 @@
 
 # TODO: пересечение двух множеств, сортировка, вывод
 
+line1 = input().split()
+line2 = input().split()
+
+common = set(line1) & set(line2)
+
+result = sorted(common, key=int)
+if result:
+    print(" ".join(result))

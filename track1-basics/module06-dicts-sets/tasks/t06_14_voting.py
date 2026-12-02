@@ -21,4 +21,14 @@
 """
 
 # TODO: подсчёт голосов словарём и выбор победителя с учётом ничьих
+n = int(input())
 
+votes = {}
+for _ in range(n):
+    name = input().strip()
+    votes[name] = votes.get(name, 0) + 1
+
+# сортируем по частоте по убыванию, при равенстве — по имени по возрастанию
+winner = sorted(votes, key=lambda name: (-votes[name], name))[0]
+
+print(f"{winner} {votes[winner]}")

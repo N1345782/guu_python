@@ -13,4 +13,16 @@
 """
 
 # TODO: сначала посчитайте частоты, затем найдите первое слово с частотой 1
+words = input().split()
 
+freq = {}
+for w in words:
+    freq[w] = freq.get(w, 0) + 1
+
+result = "-"
+for w in words:          # идём в порядке появления
+    if freq[w] == 1:
+        result = w
+        break
+
+print(result)

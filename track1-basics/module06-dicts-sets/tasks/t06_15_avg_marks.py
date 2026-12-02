@@ -20,3 +20,13 @@
 
 # TODO: словарь «имя → список оценок», затем средние
 
+n = int(input())
+
+grades = {}
+for _ in range(n):
+    name, subject, mark = input().split()
+    grades.setdefault(name, []).append(int(mark))
+
+for name, marks in grades.items():
+    avg = round(sum(marks) / len(marks), 2)
+    print(f"{name} {avg}")

@@ -14,3 +14,11 @@ a
 
 # TODO: посчитайте частоты и найдите слово-максимум
 
+words = input().split()
+
+freq = {}
+for w in words:
+    freq[w] = freq.get(w, 0) + 1
+
+best = max(freq, key=freq.get)
+print(best)

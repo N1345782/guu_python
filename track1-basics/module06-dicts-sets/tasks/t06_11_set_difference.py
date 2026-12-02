@@ -15,4 +15,10 @@
 """
 
 # TODO: разность множеств, сортировка, вывод
+a = set(map(int, input().split()))
+b = set(map(int, input().split()))
 
+diff = sorted(a - b)
+
+if diff:
+    print(*diff)

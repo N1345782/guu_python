@@ -13,3 +13,5 @@
 
 # TODO: переведите числа в множество и посчитайте элементы
 
+numbers = input().split()
+print(len(set(numbers)))

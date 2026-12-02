@@ -20,3 +20,12 @@ three три
 
 # TODO: постройте обратный словарь и выведите по sorted-ключам
 
+n = int(input())
+
+reverse = {}
+for _ in range(n):
+    english, russian = input().split()
+    reverse[russian] = english
+
+for key in sorted(reverse):
+    print(f"{key}: {reverse[key]}")

@@ -17,3 +17,13 @@
 
 # TODO: найдите пару индексов с нужной суммой
 
+nums = list(map(int, input().split()))
+target = int(input())
+
+seen = {}  # значение -> его индекс
+for j, x in enumerate(nums):
+    need = target - x
+    if need in seen:
+        print(seen[need], j)
+        break
+    seen[x] = j

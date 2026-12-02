@@ -15,3 +15,9 @@ a1b23c1
 
 # TODO: соберите множество цифр и выведите его по возрастанию
 
+text = input()
+
+digits = sorted(ch for ch in text if ch.isdigit())
+
+if digits:
+    print(" ".join(digits))

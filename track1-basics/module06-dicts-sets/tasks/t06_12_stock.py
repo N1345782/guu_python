@@ -24,4 +24,17 @@
 """
 
 # TODO: соберите словарь остатков и примените операции
+n = int(input())
 
+stock = {}
+for _ in range(n):
+    name, qty = input().split()
+    stock[name] = int(qty)
+
+m = int(input())
+for _ in range(m):
+    name, delta = input().split()
+    stock[name] += int(delta)
+
+for name in stock:  # порядок вставки = порядок первого появления
+    print(f"{name}: {stock[name]}")

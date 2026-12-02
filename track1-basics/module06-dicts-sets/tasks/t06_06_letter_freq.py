@@ -14,4 +14,12 @@
 """
 
 # TODO: частоты букв словарём, вывод по отсортированным ключам
+text = input().lower()
 
+freq = {}
+for ch in text:
+    if ch.isalpha():  # только буквы, пробелы и знаки пропускаем
+        freq[ch] = freq.get(ch, 0) + 1
+
+for ch in sorted(freq):
+    print(f"{ch}: {freq[ch]}")
