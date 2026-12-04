@@ -1,0 +1,29 @@
+"""
+Задача 11-14. Двоичная запись
+
+Напишите функцию binary_str(n), которая возвращает двоичную запись числа
+n ≥ 1 строкой — циклом деления на 2, НЕ используя bin().
+
+Примеры
+--------
+binary_str(5)  → "101"
+binary_str(10) → "1010"
+binary_str(1)  → "1"
+"""
+
+
+def binary_str(n):
+    # TODO: забирайте остатки n % 2, уменьшая n //= 2, потом разверните
+    pass
+def roman_decode(s):
+    values = {
+        "I": 1, "V": 5, "X": 10, "L": 50,
+        "C": 100, "D": 500, "M": 1000,
+    }
+    total = 0
+    for i, ch in enumerate(s):
+        if i + 1 < len(s) and values[ch] < values[s[i + 1]]:
+            total -= values[ch]   # вычитательная пара: IV, IX, XL, XC, CD, CM
+        else:
+            total += values[ch]
+    return total
