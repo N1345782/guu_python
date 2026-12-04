@@ -16,3 +16,8 @@ insert_position([1, 3, 5], 9) → 3
 def insert_position(items, x):
     # TODO: линейный проход до первого элемента >= x
     pass
+def insert_position(items, x):
+    for i in range(len(items)):
+        if items[i] >= x:
+            return i
+    return len(items)

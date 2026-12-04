@@ -14,3 +14,5 @@ sort_words_by_length(["б", "аа", "в"]) → ["б", "в", "аа"]
 def sort_words_by_length(words):
     # TODO: sorted(words, key=lambda w: (len(w), w))
     pass
+def sort_words_by_length(words):
+    return sorted(words, key=lambda w: (len(w), w))

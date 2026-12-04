@@ -15,3 +15,13 @@ kth_smallest([9, 2], 1)        → 2
 def kth_smallest(items, k):
     # TODO: k раз: найти минимум, удалить его
     pass
+def kth_smallest(items, k):
+    a = list(items)          # копия, чтобы не менять исходный
+    for _ in range(k):
+        idx = 0
+        for i in range(1, len(a)):
+            if a[i] < a[idx]:
+                idx = i
+        value = a[idx]
+        del a[idx]           # удаляем минимум
+    return value
